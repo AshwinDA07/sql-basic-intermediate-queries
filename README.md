@@ -63,3 +63,8 @@ The purpose of this project is to demonstrate how structured query language (SQL
 - **HR Analytics**: Focuses on understanding workforce trends and improving employee engagement.
 
 ---
+📈 Learning Outcomes
+- Mastery in using SQL for HR data analysis.
+- Gaining practical experience in aggregating, filtering, and summarizing datasets.
+- Understanding employee behavior patterns through data-driven insights.
+- Preparing reports that help HR decision-making processes.
